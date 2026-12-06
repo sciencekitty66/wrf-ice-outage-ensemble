@@ -43,7 +43,7 @@ The ERA5 step needs an internet connection.
 ## How to run
 
 1. Edit the paths in the Settings cell if your data are somewhere else.
-2. Run **Kernel → Restart & Run All**. The cells depend on each other and must run from top to bottom.
+2. Run **Kernel > Restart & Run All**. The cells depend on each other and must run from top to bottom.
 3. To save the figures, set `save_figs = True` before running.
 
 ## Notes and caveats
@@ -51,4 +51,3 @@ The ERA5 step needs an internet connection.
 - **ERA5 surface low on the box edge:** at all four times the lowest ERA5 MSLP in the map box lies on the box edge, so the table flags it "(box edge!)". The red "L" on those maps marks the lowest pressure inside the box, not necessarily the storm center.
 - **WRF lows and troughs:** lows and 500-hPa troughs that fall on the edge of the WRF domain are reported as "outside WRF domain", and no "L" is drawn for them.
 - **Gravity constant:** the ERA5 height conversion uses g = 9.80665 m s⁻² and the WRF conversion uses 9.81 m s⁻². The difference is negligible for these maps.
-- **"Pink" region:** both the notebook and Dr. Gray's question call the freezing-rain/sleet zone "pink". On the maps it is a light purple (`#c77dff`).
