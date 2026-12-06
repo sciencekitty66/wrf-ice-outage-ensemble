@@ -25,7 +25,6 @@ For each season, a plot of daily freezing rain summed over the domain counties a
 
 ### 3. FRZR > outage curve
 - **County-day table:** for each county and UTC day, the 2-day freezing rain (that day's county maximum plus the previous day's) and the peak percent of customers out. Customer totals come from the EAGLE-I modeled-customers file.
-- **Rows dropped:** county-seasons EAGLE-I didn't monitor, counties without customer totals, and rows above 100%.
 - **Outage:** a county-day with at least `OUT_EVENT`% of customers out (default 5%).
 - **The curve:** the probability of an outage in each 2-day freezing-rain bin: 0, 0–2.5, 2.5–6.35, 6.35–12.7, 12.7–20 and ≥ 20 mm. The 95% confidence intervals come from resampling whole weeks 1,000 times. The curve is saved as `frzr_outage_curve.csv`.
 
@@ -48,7 +47,7 @@ For each season, a plot of daily freezing rain summed over the domain counties a
 Rebuilds the curve with 1, 2, 5 and 10% outage thresholds and scores each version on the event.
 
 ### 8. County size
-The curve split into small, medium and large counties (terciles of customers served).
+The curve split into small, medium and large counties.
 
 ## Requirements
 
@@ -57,11 +56,11 @@ Python 3 with:
 - `herbie-data` (and `cfgrib`) for HRRR
 - `scipy`, `scikit-learn`, `requests`, `tqdm`
 
-**Internet access** is needed to download HRRR (first run only), the Census county shapefile, and EAGLE-I from figshare. The event-year EAGLE-I file is read from disk.
+**Internet access** is needed to download HRRR (first run only), the Census county shapefile, and EAGLE-I.
 
 ## How to run
 
 1. Edit the **EDIT PER EVENT** block.
-2. Run **Kernel → Restart & Run All**.
+2. Run **Kernel > Restart & Run All**.
 
 The first run downloads four seasons of HRRR, which takes a long time. Later runs use the cache.
