@@ -6,7 +6,7 @@ The main case study is the **14 December 2024** winter storm. The workflow is se
 
 ## Workflow: run the notebooks in this order
 
-Each notebook has its own README with full details (data, settings, outputs and caveats). Read it before running that notebook.
+Each notebook has its own README with full details (data, settings, outputs and caveats). Please read before running that notebook.
 
 | Step | Notebook | README | What it does |
 |---|---|---|---|
@@ -28,4 +28,4 @@ Each notebook has a settings cell at the top. Set the event date (and storm days
 - **For users on the university HPC:** the raw WRF output files are stored in the shared project directory. The derived files (FRAM inputs, flat ice, cached HRRR and EAGLE-I data) are written to the folders set in each notebook's settings cell.
 
 ## License
-Open Source / MIT License
+MIT License
