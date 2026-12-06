@@ -56,14 +56,6 @@ The 90th percentile of storm-total radial ice across members at each grid point,
 ### 8. Save flat ice
 Saves the modified-FRAM flat ice (running total, mm) for every member and time as `fram_flatice_<event_date>.nc`, for use in the outage notebook.
 
-## Files
-
-| File | Written by | Description |
-|---|---|---|
-| `wrf_framinputs_<member>_<event_date>.nc` | Section 1 | FRAM inputs for one member |
-| `fram_flatice_<event_date>.nc` | Section 8 | Flat ice (`flat_ice_mm`) for all members, compressed float32 |
-| `*.png` | Figure cells, only if `save_figs = True` | Figures |
-
 ## Settings
 
 All event-specific settings are in the **Settings** cell:
@@ -89,7 +81,7 @@ Section 1 uses `fork` multiprocessing, so it needs Linux or macOS. Cartopy downl
 ## How to run
 
 1. Check the paths in the Settings cell.
-2. Run **Kernel → Restart & Run All**. Section 1 only processes members that haven't been saved yet. The later sections need all the member files.
+2. Run **Kernel > Restart & Run All**. Section 1 only processes members that haven't been saved yet. The later sections need all the member files.
 
 ## Notes
 
